@@ -1,0 +1,3 @@
+# ChatUp
+
+iniciando o app
